@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ronie L. Cabanlit | Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="nav" id="navbar">
+    <div class="nav-inner">
+      <div class="logo">R<span>.</span>C</div>
+      <div class="nav-links" id="navLinks"></div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-bg-1"></div>
+    <div class="hero-bg-2"></div>
+
+    <div class="hero-inner">
+      <div class="hero-grid">
+        <div class="avatar-wrap">
+          <div class="avatar-ring">
+            <div class="avatar-inner">
+              <img src="./profile.jpg?v=2" alt="Ronie L. Cabanlit" class="profile-photo">
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="eyebrow">Portfolio</div>
+          <h1 id="heroName"></h1>
+          <p class="hero-title" id="heroTitle"></p>
+
+          <div class="hero-buttons">
+            <a class="btn-primary" id="emailBtn" href="#">Get in Touch</a>
+            <a class="btn-outline" id="phoneBtn" href="#"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat fade-in">
+          <div class="stat-value">14+</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+        <div class="stat fade-in">
+          <div class="stat-value">2</div>
+          <div class="stat-label">Companies</div>
+        </div>
+        <div class="stat fade-in">
+          <div class="stat-value">7</div>
+          <div class="stat-label">Core Skills</div>
+        </div>
+        <div class="stat fade-in">
+          <div class="stat-value">4</div>
+          <div class="stat-label">Languages</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+    <section id="profile">
+      <div class="fade-in">
+        <div class="section-label">About Me</div>
+        <div class="section-title">Profile</div>
+      </div>
+
+      <div class="fade-in" style="transition-delay: 0.1s;">
+        <div class="profile-quote" id="profileText"></div>
+      </div>
+
+      <div class="contact-pills" id="contactPills"></div>
+    </section>
+
+    <section id="experience">
+      <div class="fade-in">
+        <div class="section-label">Career</div>
+        <div class="section-title">Work Experience</div>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-line"></div>
+        <div id="experienceList"></div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="fade-in">
+        <div class="section-label">Academic</div>
+        <div class="section-title">Education</div>
+      </div>
+
+      <div class="education-grid" id="educationList"></div>
+    </section>
+
+    <section id="projects">
+      <div class="fade-in">
+        <div class="section-label">Portfolio</div>
+        <div class="section-title">Projects</div>
+      </div>
+
+      <div class="projects-grid" id="projectsList"></div>
+    </section>
+
+    <section id="skills">
+      <div class="fade-in">
+        <div class="section-label">Capabilities</div>
+        <div class="section-title">Skills &amp; Languages</div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="fade-in" style="transition-delay: 0.1s;">
+          <div class="card">
+            <div class="mini-label">Core Skills</div>
+            <div class="skill-tags" id="skillsList"></div>
+          </div>
+        </div>
+
+        <div class="fade-in" style="transition-delay: 0.2s;">
+          <div class="card">
+            <div class="mini-label">Languages</div>
+            <div id="languagesList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="references" style="padding-bottom: 80px;">
+      <div class="fade-in">
+        <div class="section-label">Vouched By</div>
+        <div class="section-title">References</div>
+      </div>
+
+      <div class="references-grid" id="referencesList"></div>
+    </section>
+  </div>
+
+  <div class="footer">© 2025 Ronie L. Cabanlit · Davao City, Philippines</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
