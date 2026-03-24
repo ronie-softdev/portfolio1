@@ -1,6 +1,6 @@
 const data = {
   name: "Ronie L. Cabanlit",
-  title: "FULL STACK WEB DEVELOPER / DATA ENGINEER",
+  title: "JUNIOR WEB DEVELOPER / ASPIRING DATA ENGINEER",
   contact: {
     phone: "09672740967",
     email: "johnraven010414@gmail.com",
