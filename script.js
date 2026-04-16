@@ -1,6 +1,6 @@
 const data = {
   name: "Ronie L. Cabanlit",
-  title: "JUNIOR WEB DEVELOPER / ASPIRING DATA ENGINEER",
+  title: "/ BSIT STUDENT /JUNIOR WEB DEVELOPER / ASPIRING DATA ENGINEER",
   contact: {
     phone: "09672740967",
     email: "johnraven010414@gmail.com",
@@ -60,7 +60,7 @@ const data = {
     {
       school: "Interface Computer College",
       degree: "BS Information Technology",
-      period: "2023 – 2025",
+      period: "2023 – 2026",
       level: "College"
     },
     {
@@ -111,7 +111,6 @@ const data = {
 };
 
 const NAV = ["Profile", "Experience", "Education", "Projects", "Skills", "References"];
-
 const heroName = document.getElementById("heroName");
 const heroTitle = document.getElementById("heroTitle");
 const emailBtn = document.getElementById("emailBtn");
@@ -126,6 +125,7 @@ const languagesList = document.getElementById("languagesList");
 const referencesList = document.getElementById("referencesList");
 const navLinks = document.getElementById("navLinks");
 const navbar = document.getElementById("navbar");
+
 
 function renderNav() {
   navLinks.innerHTML = NAV.map(item => {
